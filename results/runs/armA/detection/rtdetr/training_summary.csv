@@ -1,0 +1,6 @@
+"Model","Seed","Status","DurationMinutes","Output"
+"rtdetr","42","COMPLETED","160.78","results\runs\armA\detection\rtdetr\seed42"
+"rtdetr","43","COMPLETED","130.54","results\runs\armA\detection\rtdetr\seed43"
+"rtdetr","44","COMPLETED","160.66","results\runs\armA\detection\rtdetr\seed44"
+"rtdetr","45","COMPLETED","152.12","results\runs\armA\detection\rtdetr\seed45"
+"rtdetr","46","COMPLETED","159.19","results\runs\armA\detection\rtdetr\seed46"

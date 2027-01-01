@@ -1,0 +1,158 @@
+{
+  "model": "retinanet",
+  "coco": "data/processed/clean/unique_all.coco.json",
+  "images": "data/raw/roboflow_export",
+  "splits_dir": "data/processed/splits",
+  "seed": 45,
+  "out": "results\\runs\\armA\\detection\\retinanet\\seed45",
+  "epochs": 40,
+  "patience": 10,
+  "batch_size": 2,
+  "workers": 0,
+  "min_size": 512,
+  "max_size": 640,
+  "lr": 0.0025,
+  "clip": 1.0,
+  "image_score_threshold": 0.001,
+  "smoke": false,
+  "class_names": [
+    "Bayam-Diseased",
+    "Bayam-Healthy",
+    "Pakcoy-Diseased",
+    "Pakcoy-Healthy",
+    "Selada-Diseased",
+    "Selada-Healthy"
+  ],
+  "device": "cuda",
+  "torch_version": "2.14.1+cu126",
+  "torchvision_version": "0.29.1+cu126",
+  "precision": "fp32",
+  "parameters": 32251674,
+  "trainable_parameters": 32029274,
+  "selection_metric": "natural_valid_map",
+  "split_sizes": {
+    "train": 1271,
+    "test": 200,
+    "valid": 202
+  },
+  "best_epoch": 31,
+  "valid_map": 0.2008732110261917,
+  "epochs_completed": 40,
+  "epoch_seconds_total": 11770.080095100217,
+  "test": {
+    "all": {
+      "n_images": 200,
+      "map": 0.2539631724357605,
+      "map_50": 0.45780351758003235,
+      "map_75": 0.2363578975200653,
+      "mar_100": 0.5463820695877075,
+      "ap_per_class": {
+        "Bayam-Diseased": 0.2571276128292084,
+        "Bayam-Healthy": 0.3944571316242218,
+        "Pakcoy-Diseased": 0.14324074983596802,
+        "Pakcoy-Healthy": 0.2526688575744629,
+        "Selada-Diseased": 0.2616065442562103,
+        "Selada-Healthy": 0.21467813849449158
+      },
+      "accuracy": 0.72,
+      "img_macro_f1": 0.6807148257571369,
+      "macro_f1_fixed_six": 0.6807148257571369,
+      "macro_precision": 0.6903773874048263,
+      "macro_recall": 0.6914703737620403,
+      "cond_macro_f1": 0.9329464861379755,
+      "no_detection_count": 0,
+      "img_f1_per_class": {
+        "Bayam-Diseased": 0.35555555555555557,
+        "Bayam-Healthy": 0.9354838709677419,
+        "Pakcoy-Diseased": 0.4444444444444444,
+        "Pakcoy-Healthy": 0.8947368421052632,
+        "Selada-Diseased": 0.7874015748031497,
+        "Selada-Healthy": 0.6666666666666666
+      },
+      "support": {
+        "Bayam-Diseased": 30,
+        "Bayam-Healthy": 32,
+        "Pakcoy-Diseased": 27,
+        "Pakcoy-Healthy": 35,
+        "Selada-Diseased": 63,
+        "Selada-Healthy": 13
+      }
+    },
+    "natural": {
+      "n_images": 164,
+      "map": 0.2124541699886322,
+      "map_50": 0.419005811214447,
+      "map_75": 0.18048177659511566,
+      "mar_100": 0.524133026599884,
+      "ap_per_class": {
+        "Bayam-Diseased": 0.26674047112464905,
+        "Bayam-Healthy": 0.25807324051856995,
+        "Pakcoy-Diseased": 0.1438867747783661,
+        "Pakcoy-Healthy": 0.19925333559513092,
+        "Selada-Diseased": 0.2793089747428894,
+        "Selada-Healthy": 0.1274622529745102
+      },
+      "accuracy": 0.676829268292683,
+      "img_macro_f1": 0.6535381259052985,
+      "macro_f1_fixed_six": 0.6535381259052985,
+      "macro_precision": 0.6870983115468409,
+      "macro_recall": 0.6483529857788293,
+      "cond_macro_f1": 0.9185001129433025,
+      "no_detection_count": 0,
+      "img_f1_per_class": {
+        "Bayam-Diseased": 0.36363636363636365,
+        "Bayam-Healthy": 0.8235294117647058,
+        "Pakcoy-Diseased": 0.4444444444444444,
+        "Pakcoy-Healthy": 0.8709677419354839,
+        "Selada-Diseased": 0.7936507936507936,
+        "Selada-Healthy": 0.625
+      },
+      "support": {
+        "Bayam-Diseased": 29,
+        "Bayam-Healthy": 10,
+        "Pakcoy-Diseased": 27,
+        "Pakcoy-Healthy": 28,
+        "Selada-Diseased": 62,
+        "Selada-Healthy": 8
+      }
+    },
+    "plain": {
+      "n_images": 36,
+      "map": 0.49036791920661926,
+      "map_50": 0.6686311960220337,
+      "map_75": 0.551069438457489,
+      "mar_100": 0.6557575464248657,
+      "ap_per_class": {
+        "Bayam-Diseased": 0.44999998807907104,
+        "Bayam-Healthy": 0.8657360672950745,
+        "Pakcoy-Diseased": null,
+        "Pakcoy-Healthy": 0.4830586016178131,
+        "Selada-Diseased": 0.05891089141368866,
+        "Selada-Healthy": 0.5941340327262878
+      },
+      "accuracy": 0.9166666666666666,
+      "img_macro_f1": 0.541010101010101,
+      "macro_f1_fixed_six": 0.4508417508417509,
+      "macro_precision": 0.5246376811594203,
+      "macro_recall": 0.5599999999999999,
+      "cond_macro_f1": 0.4857142857142857,
+      "no_detection_count": 0,
+      "img_f1_per_class": {
+        "Bayam-Diseased": 0.0,
+        "Bayam-Healthy": 0.9777777777777777,
+        "Pakcoy-Diseased": null,
+        "Pakcoy-Healthy": 1.0,
+        "Selada-Diseased": 0.0,
+        "Selada-Healthy": 0.7272727272727273
+      },
+      "support": {
+        "Bayam-Diseased": 1,
+        "Bayam-Healthy": 22,
+        "Pakcoy-Diseased": 0,
+        "Pakcoy-Healthy": 7,
+        "Selada-Diseased": 1,
+        "Selada-Healthy": 5
+      }
+    }
+  }
+}

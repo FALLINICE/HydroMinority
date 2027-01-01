@@ -1,0 +1,13 @@
+{
+  "seed": 43,
+  "test_total": 212,
+  "test_eligible": 194,
+  "background_specific_training_prior": {
+    "0": "Selada-Diseased",
+    "1": "Bayam-Healthy"
+  },
+  "prior_training_scope": "eligible training images only",
+  "classifier_source": "results\\runs\\armA\\classification",
+  "background_source": "results\\runs\\armA\\background_only",
+  "macro_f1_definition": "mean over classes present in subset ground truth"
+}

@@ -1,0 +1,195 @@
+file,plain_bg,true,resnet50,efficientnet_b0,convnext_tiny,vit_b_16,swin_t,background_histogram,majority_prior,background_specific_prior
+07_jpg.rf.MtWGkPZZhlAnroZs76zQ.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+07_png.rf.62ZjhjlgGwsP2Ur7Mw50.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+100_jpg.rf.3PsKCux4Cdd4Sqngi0he.jpg,1,Pakcoy-Diseased,Selada-Diseased,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Healthy,Selada-Diseased,Bayam-Healthy
+101_jpg.rf.opo00TxqNOWHkWCGw9d6.jpg,1,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Diseased,Bayam-Healthy
+102_png.rf.ABmKKc1yiYTn1EXOhheZ.png,0,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+107_jpg.rf.9oMN8OutM7kEWvb8HJL3.jpg,0,Pakcoy-Diseased,Bayam-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+10_jpg.rf.1iw0N2DwzbFGmxplEyy0.jpg,0,Pakcoy-Diseased,Selada-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+119_png.rf.13ruQp3agucIEzwzhMZE.png,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+11_jpg.rf.ZMhG3sT8VJhI2kgKAkAE.jpg,0,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+12 - Copy_jpg.rf.3xYvdD3MPH9REganteTD.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+125_png.rf.LtQdDdJS5e8lqV35l0e3.png,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+127_png.rf.KsJy4lYCGWhgzAicJlls.png,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+132_png.rf.4f2WY4WiQyx0zeK5P6Jp.png,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Healthy,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+13_jpg.rf.8YWiNZFwvojxUXE8jjAx.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+14_jpg.rf.55nWaSFUUQTrsnwWLORz.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+15 - Copy_jpg.rf.9mFA4kSSXlEgFr6kaWh2.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+16 - Copy_jpg.rf.Mq6IBQoBQX47OyV9dASs.jpg,0,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+16_jpg.rf.aXpvnXN0nCwJ3Uj387xt.jpg,0,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+16_png.rf.5Ct2sSO4M9XrLSVzy7rz.png,0,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+17_jpg.rf.dpLnHYmXDKLUJurw3usW.jpg,0,Pakcoy-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+18 - Copy_jpg.rf.keTGdtB9Mi6LIqNRAIXK.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+18_jpg.rf.7XZuIXztNP3Ab939i7Pk.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+18_png.rf.Lxi43s8VIuZWrCJDdK6M.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+19_jpg.rf.TyOb4P3vZ8wohyANSxEC.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+19_png.rf.6VQnsMQTI2ZOnVEwUes4.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+1_jpg.rf.3Ji5NWNWrpdzS0oyQ449.jpg,1,Selada-Healthy,Bayam-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Diseased,Bayam-Healthy
+22_jpg.rf.4F0eSgqwgSlphYuwikwA.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+23 - Copy_jpg.rf.xKWkSYMK7nmc2B2RNMJj.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+23_jpg.rf.KVCHRrP8KOyirpFWRXTQ.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+25_jpg.rf.6rDe7y6j8IKMQUernr1x.jpg,0,Selada-Diseased,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+25_png.rf.ktbv2qbGqhVHPIiZX8bk.png,0,Selada-Diseased,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+27 - Copy_jpg.rf.gqygNnhrXxTdK5SCmnkL.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+27_jpg.rf.AtHe901co5bZYFNFPgV5.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+27_jpg.rf.wj3MwDrxkCpABtK9Xgfs.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+29 - Copy_jpg.rf.PezkLiwl2iWfWsbbTj5V.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+29_jpg.rf.fgeJr0ClPeWEbj2dTKJl.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+2_jpg.rf.HTv6FeyHVIA3xB8TTOQc.jpg,0,Bayam-Diseased,Bayam-Healthy,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+30_jpg.rf.2KRulIXtjvQuqkS4QrwY.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Healthy,Selada-Diseased,Selada-Diseased
+30_jpg.rf.MuxOHBISF13Y5H6annVh.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+31_jpg.rf.8r6wvAquKninsurUNgbW.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+33_jpg.rf.K0tUnNSHzRCHR7ePh1wU.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+33_jpg.rf.vuqSdnCyctH1XaahxhfM.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+35_jpg.rf.EdBzKqJex8oIiaW2Ncjm.jpg,0,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+37 - Copy_jpg.rf.N0rHT1t3YOZOcdvbRktz.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+38_jpg.rf.74VdQVTlSLyUgkVAxxLd.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased
+39 - Copy_jpg.rf.1nFyrVOSz8DrulRlF84T.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+3_jpg.rf.0DbMI1bTITd8TYqw5Xjr.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+41_jpg.rf.aPySQvPKMrU6OzuWEKoz.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+45 - Copy_jpg.rf.diBrynSkGZxihc4IjO3b.jpg,1,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+46_jpg.rf.Tkd4BpxMb8MEeJx6ZLa9.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+47_jpg.rf.HXqxleGXEgfduTQn73fX.jpg,0,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased
+49_jpg.rf.AjCmvnNBi3JrekWTgCLZ.jpg,1,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Diseased,Bayam-Healthy
+4AMLARFK2GVH_jpg.rf.6f0vaOpGLNzL8YLkRCbX.jpg,0,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+51_jpg.rf.43wcYLXpAvwgkEAO0GVb.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+53_jpg.rf.I2WqIicTQrPzAfNxzVjl.jpg,0,Pakcoy-Diseased,Selada-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+53_jpg.rf.SMgqKCIvUOMx3llXWX8h.jpg,0,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+55_jpg.rf.hJkpDWFkIzElLZSLf6uN.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+56_jpg.rf.GiPUgKqUr6g7S6wLWEEm.jpg,0,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+58_jpg.rf.9N8dcmCMhoVuk67CesWP.jpg,0,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+5_jpg.rf.6w2Zgs4EsS2xBHQG3qqY.jpg,0,Bayam-Diseased,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+6 - Copy_jpg.rf.kl6ue9f8IRLzLIT4i2ck.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+60 - Copy_jpg.rf.TJnMmfzzuLkZnCeZDN9J.jpg,0,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+60_jpg.rf.1Lh86LhxgSvXbPMDQ6JI.jpg,0,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased
+63 - Copy_jpg.rf.1n75yFYNhibdgasUThiN.jpg,0,Selada-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+63_jpg.rf.GxsS7SVXK7sYoNvHwg4y.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased
+64_jpg.rf.DRH4hkQw224Q0mhyakx3.jpg,0,Bayam-Diseased,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+64_jpg.rf.d5qi4iZncfbpixZDINDz.jpg,0,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+67 - Copy_jpg.rf.A6bydyO0coE9iXR8CUWd.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+67_jpg.rf.K7LtMlg1LsB7NNxeOV0c.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+69_jpg.rf.YP1AwXr9HWlFi9hxajLx.jpg,0,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+70_jpg.rf.TIFQ4MdsnWoRZSTPc5JP.jpg,0,Selada-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Bayam-Healthy,Selada-Diseased,Selada-Diseased
+74_jpg.rf.3AUwY0pn0m9uK2cNV2XA.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+75 - Copy_jpg.rf.8MWMvB2aZ5i78XFrbDml.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+76_jpg.rf.G2Tedz6twmmYCbnWgys4.jpg,0,Selada-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+77_jpg.rf.3S2kCgnkZmUDdbQl9q02.jpg,0,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Healthy,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+78_jpg.rf.CNyBGcxH7bY1Jlhs5ash.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+79_jpg.rf.OLMssEFDp0wBQUdesfez.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+79_jpg.rf.VXUmcVlsLpu6UYOjWPbK.jpg,0,Selada-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+7_jpg.rf.2uuXVetw2mr7kPFy44M5.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+85_jpg.rf.LAfOq5qRQnXkPSOW8ziR.jpg,1,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Diseased,Bayam-Healthy
+86_jpg.rf.0qFg0oWNaOSwrt3PVDzF.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+87_jpg.rf.iX41HcvgtAcHISg5ViMW.jpg,1,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Diseased,Bayam-Healthy
+92_jpg.rf.7vumFvfUy09wdBhZlaWP.jpg,0,Pakcoy-Diseased,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+92_jpg.rf.GzXD9thuHj7KWn677Zr5.jpg,1,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Diseased,Bayam-Healthy
+96_png.rf.VoGt2HRth0sEjieZp5Ci.png,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+AS10_jpg.rf.RDhS8SNHFRcGcDHyqi0l.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+AS12_jpg.rf.n1wprONEaTkEpBIu3S3A.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+AS13_jpg.rf.Iqzpf8REoQCtzV6E4s0j.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+AS27_jpg.rf.TgNJ5V6RfLDgGtVNi4X9.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+AS41_jpg.rf.6kS7VZmg6VGawcl5auYB.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+AS4_jpg.rf.G11ZIwqA7tyjAmk4Hfhi.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+AS68_JPG.rf.GCIT3NHCAmq6xsWxaAJK.JPG,0,Bayam-Healthy,Bayam-Healthy,Bayam-Diseased,Bayam-Healthy,Bayam-Healthy,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+AS6_jpg.rf.nhgnYQDqpK6xTIBRsVep.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+AS77_jpg.rf.nzUclDr8cFSRzDsIAAXK.jpg,0,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+AS95_jpg.rf.msqMwhBfZw9mHPTjJrKO.jpg,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Pakcoy-Healthy,Selada-Diseased,Bayam-Healthy
+DM12_png.rf.9KcFWx4J55gIsREGtBA5.png,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+DM20_jpg.rf.cvLN8KgI5wNh82S2Z9QU.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+DM8_jpg.rf.OUiX43Hd3Z0QWiziG9vn.jpg,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+IMG_20220102_141100-removebg-preview_png.rf.0VwQJ88U4SzXZkzdpxpa.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_141820-removebg-preview_png.rf.H40SmJLJ9zzRQGj57Cio.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_142026-removebg-preview_png.rf.J9oYwTBGX70bjAbp3L6C.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_142034-removebg-preview_png.rf.PavTddDFIHxVcv2rtVvz.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_142154-removebg-preview_png.rf.ia1eD9ehk6uV0D6q3Yux.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_142222-removebg-preview_png.rf.Ky5dAUi8xMVWGt8u5TIv.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_142952-removebg-preview_png.rf.QeyB3W0rRkpPDOEIYo9J.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_143151-removebg-preview_png.rf.5cqu3QohAiP7cmmMkDF0.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_143214-removebg-preview_png.rf.T2ZfFpiR1szrnq8GTsIV.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_143225-removebg-preview_png.rf.cKa1W82AaLBcLgwwyYAf.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_143230-removebg-preview_png.rf.tUlW0xEAHgx2KKrzXOso.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_144957-removebg-preview_png.rf.ATy5zH9upxuDRZepgD0E.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145322-removebg-preview_png.rf.Mq5ldlw0Vl7TFzwyXbs6.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145340-removebg-preview_png.rf.6BHBtRlUVKzMP86m0KLA.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145424-removebg-preview_png.rf.pbbYzDjrBGZ3WoVNZJ73.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145431-removebg-preview_png.rf.FrbhPUICMCVFfXXsJU0t.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145518-removebg-preview_png.rf.IQQGMwLrYEeYuDvWGlVL.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145526-removebg-preview_png.rf.O9c3vFKyWz5GJ2sIJMmU.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145742-removebg-preview_png.rf.o9pf1te60kXFEa6yrnYy.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145831-removebg-preview_png.rf.ZFPRLxP8v6a53BXxjGvH.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145836-removebg-preview_png.rf.PrGthQhfbcufAnJjQQKn.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_145846-removebg-preview_png.rf.RXya2KTeDl3UMWuPiZiv.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_150030-removebg-preview_png.rf.sw4rmq8U8CEjOeCrtbwr.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+IMG_20220102_150103-removebg-preview_png.rf.8jMw3vaz2VUAqa777Kxw.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+Screenshot_2022-12-28-19-39-27-577_com-google-android-googlequicksearchbox_png.rf.906uoeqfsvwPhvWVCSE1.png,0,Pakcoy-Diseased,Selada-Diseased,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+ba12_jpg.rf.WZeMUdkVfJa9de4jEaRH.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+ba12_png.rf.Lg5c5YRzCvSzjH8vIR03.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+ba20_jpg.rf.jvbzHsX7G4WobS0rVBXb.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+ba20_png.rf.HTrEYHyaZ74H85pfA9F0.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bc10_png.rf.3J00MgwUeXYFE9XzuwfC.png,0,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bc19_png.rf.AkKilieDPPUxURK9sOoH.png,0,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+bc29_png.rf.C3S48jINFQCv3XVuJi9s.png,0,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy106_jpg.rf.32kokdbkFWH3B35kcoGr.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy119_jpg.rf.FUcSrGS5MpTbjZxCO8YI.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy11_jpg.rf.BlxEvvBvI7Ew102XRmB9.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy126_jpg.rf.XCysGaRxhNT13TDkpbgE.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy131_jpg.rf.3PoAoi0T6wCzERKO2h4S.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy139_jpg.rf.01xDTKMMRBtFzFAvZYeS.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy142_jpg.rf.Dy19fSzRKkC3E379VNNw.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy145_jpg.rf.VKYe7v4gz91BFqBVI04b.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy14_jpg.rf.2wqDSZG4XvmnnRKft4dl.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy159_jpg.rf.UShe9umii0znD8vFddeL.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy166_jpg.rf.7HLsHMuxSEAxpb3VbZ51.jpg,1,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Healthy,Selada-Diseased,Bayam-Healthy
+bokchoy_healthy167_jpg.rf.BGXsEg3qj2L45uB1txpE.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy177_jpg.rf.JYjHsDsSIXRHsMmRiQnW.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy186_jpg.rf.PACgtdqzonMDUanPLa4v.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy187_jpg.rf.HQyKFiFw8a2VUYEhwQWG.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy1_jpg.rf.db5GyDLyWWwIMFfslHtA.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy231_jpg.rf.FD7EZzLFSPaFce7bboYA.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Bayam-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Bayam-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy239_jpg.rf.gPBlG7SimyycPZGuaS2O.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy24_jpg.rf.0ooV2oAANdOnB9T8u633.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Healthy,Bayam-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy252_jpg.rf.5IHKbZXucjpSSYR049fC.jpg,1,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Healthy,Selada-Diseased,Bayam-Healthy
+bokchoy_healthy254_jpg.rf.2LnYfQX5XAeZssq0iBNZ.jpg,1,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Bayam-Healthy
+bokchoy_healthy264_jpg.rf.9JOrEK0T5WenUzJz72r5.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy308_jpg.rf.2qL0YGWN2d2ldToojWL2.jpg,1,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Bayam-Healthy
+bokchoy_healthy319_jpg.rf.63VK4dfueEIpivJV6bQc.jpg,1,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Bayam-Healthy
+bokchoy_healthy320_jpg.rf.Eg1tfKejuBHvKGOsvKxV.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy321_jpg.rf.5u3RIdVYplnPbLmOGU3s.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy332_jpg.rf.Dg8jRl0599ylXa5ZiImL.jpg,1,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Bayam-Healthy
+bokchoy_healthy34_jpg.rf.TIjLOjC7zKioJcsZ8mQb.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy42_jpg.rf.exGqATd0f0OG8FWSSP2k.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Bayam-Healthy,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy52_jpg.rf.HqVobgAJN0kkHdodOJBi.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy76_jpg.rf.CDMj918631rjcO3angWx.jpg,0,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Healthy,Pakcoy-Diseased,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy7_jpg.rf.2SmZ4c4ofDPdipgHjiPf.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+bokchoy_healthy92_jpg.rf.5ZAljsjDPodUS88HEOHd.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+bokchoy_healthy94_jpg.rf.SjqcdRV2qIidyFM0mJme.jpg,0,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+h12_jpg.rf.3VxmIAPDl5zSgNoK9lq6.jpg,0,Selada-Healthy,Pakcoy-Diseased,Selada-Healthy,Selada-Healthy,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+h17_jpg.rf.07UnzCbKZBJEmanhvcCZ.jpg,0,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased
+h4_jpg.rf.A8kGwQUcKK98SeE9P5XH.jpg,0,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Selada-Healthy,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+imgonline-com-ua-Rotate360-cTVheHrsHoqR-removebg-preview_png.rf.MP6uZ9Rezp2tU4WehxLZ.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+imgonline-com-ua-Rotate360-hhNgiHHcpl8Kx7q-removebg-preview_png.rf.0md3kCrIbVznkMdwDZK0.png,1,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+let13_png.rf.4R0WY4aM4tMcepU790nv.png,1,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+let21_png.rf.6I5HpfjJhD0p8loNfbay.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+let37_png.rf.GXdzAv0m0vpTeyDcZW5B.png,0,Selada-Diseased,Selada-Healthy,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+let45_png.rf.2rc0Qh5wNXe8IN7HPTaT.png,0,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+let7_png.rf.Dmodb6MpBbQx7iM9Bavj.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+let9_png.rf.SlTORM5ZItnhGkjD2CLj.png,1,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+lettuce_anthracnose16_jpg.rf.30IuhdF6gsbdKhgJHB1W.jpg,0,Selada-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+lettuce_anthracnose30_jpg.rf.Ve4cgsMV7JC7GZWNtPtj.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+lettuce_downy11_jpg.rf.BIjtwF0trJAMxeci1qu5.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+lettuce_downy19_jpg.rf.aPPbdpT0qyEIUAH3y8jL.jpg,1,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Bayam-Healthy,Selada-Diseased,Bayam-Healthy
+s01_png.rf.iKp6kxSYvyefmHobxDb7.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+s16_jpg.rf.1ICoTqinyesQMMmT3byA.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+s16_png.rf.5FczTdTxABSKfcrR5RVH.png,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+sd50_png.rf.2aBBABN32p96vyrT2uwl.png,0,Bayam-Diseased,Pakcoy-Diseased,Bayam-Diseased,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+spinach_anthra11_jpg.rf.7TX0DVfMx9UCdIxlIXSY.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+spinach_anthrac13_jpg.rf.I56vg5qDKIASEFCW3ady.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+spinach_anthrac1_jpg.rf.9CspqsD4IYlI5RIBLqer.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+spinach_anthrac26_jpg.rf.PqMKCU943TftSIenMXiV.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+spinach_anthrac30_jpg.rf.DVajNECKE94IjSmBks6F.jpg,0,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+spinach_anthrac35_jpg.rf.nTPSiKjfX66DmVr37KTW.jpg,0,Bayam-Diseased,Bayam-Diseased,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased
+spinach_downymildew25_jpg.rf.fwObpzgg5dp7TbAQRw5I.jpg,0,Bayam-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+spinach_downymildew49_jpg.rf.905AUKdkPrRXWmcIgbjz.jpg,0,Bayam-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased
+th (11)_jpg.rf.1u9tGlGeKo14Dis5WE26.jpg,0,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Selada-Diseased,Pakcoy-Diseased,Selada-Diseased,Selada-Diseased
+th (16)_jpg.rf.e18X3e35bWwe7nhBaPWm.jpg,0,Selada-Diseased,Selada-Healthy,Selada-Diseased,Selada-Diseased,Selada-Healthy,Selada-Diseased,Bayam-Diseased,Selada-Diseased,Selada-Diseased
+th (5)_jpg.rf.bXu8nc9vrpSU40FNVHfw.jpg,0,Selada-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Diseased,Pakcoy-Healthy,Selada-Diseased,Selada-Diseased

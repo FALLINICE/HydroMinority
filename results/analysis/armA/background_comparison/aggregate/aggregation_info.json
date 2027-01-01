@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "source": "results\\analysis\\armA\\background_comparison",
+  "std": "sample (ddof=1)",
+  "macro_f1": "classes present in ground truth",
+  "fixed_six_macro_f1": "all six classes, absent classes score zero",
+  "per_class": "absent ground-truth classes excluded from mean and SD",
+  "coverage": "pooled counts are repeated evaluations, not unique images",
+  "paired_differences": "A minus B, within seed; descriptive only"
+}

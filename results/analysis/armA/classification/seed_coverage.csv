@@ -1,0 +1,6 @@
+model,completed_seeds,missing_seeds
+convnext_tiny,"42,43,44,45,46",
+efficientnet_b0,"42,43,44,45,46",
+resnet50,"42,43,44,45,46",
+swin_t,"42,43,44,45,46",
+vit_b_16,"42,43,44,45,46",

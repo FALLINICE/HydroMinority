@@ -1,0 +1,8 @@
+class,test,train,valid,total
+Bayam-Diseased,228,1420,392,2040
+Bayam-Healthy,148,1282,375,1805
+Combining,0,0,0,0
+Pakcoy-Diseased,153,963,271,1387
+Pakcoy-Healthy,183,1252,337,1772
+Selada-Diseased,167,1146,333,1646
+Selada-Healthy,110,814,237,1161

@@ -1,0 +1,78 @@
+@'
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw datasets
+/data/raw/
+
+# Dataset images
+/data/**/*.jpg
+/data/**/*.jpeg
+/data/**/*.png
+/data/**/*.webp
+/data/**/*.bmp
+/data/**/*.tif
+/data/**/*.tiff
+
+# Generated datasets and masks
+/data/masks/
+/data/generated/
+/data/processed/masks/
+/data/processed/armB/
+/data/processed/armC/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Smoke tests and temporary files
+**/smoke/
+**/smoke_*/
+*.tmp
+*.bak
+temp/
+tmp/
+
+# Model caches and monitoring
+.cache/
+huggingface_cache/
+wandb/
+lightning_logs/
+'@ | Set-Content -Encoding ascii .gitignore

@@ -1,0 +1,52 @@
+[
+  {
+    "file": "17_jpg.rf.bU7HPYkb0TyIy1szDPlO.jpg",
+    "split": "train",
+    "label": "Pakcoy-Diseased",
+    "tie": true,
+    "box_counts": {
+      "Pakcoy-Diseased": 2,
+      "Pakcoy-Healthy": 2
+    }
+  },
+  {
+    "file": "spinach_downymildew41_jpg.rf.GKzR9wpM1nrghc2hdZZk.jpg",
+    "split": "train",
+    "label": "Bayam-Diseased",
+    "tie": false,
+    "box_counts": {
+      "Bayam-Diseased": 2,
+      "Selada-Diseased": 1
+    }
+  },
+  {
+    "file": "16_jpg.rf.cIsTt6qW1V4x8s03dzRQ.jpg",
+    "split": "train",
+    "label": "Pakcoy-Diseased",
+    "tie": false,
+    "box_counts": {
+      "Pakcoy-Diseased": 2,
+      "Selada-Diseased": 1
+    }
+  },
+  {
+    "file": "15_jpg.rf.CO7zqX7e5UB4Rk5qq6tf.jpg",
+    "split": "valid",
+    "label": "Pakcoy-Diseased",
+    "tie": false,
+    "box_counts": {
+      "Pakcoy-Diseased": 6,
+      "Selada-Diseased": 1
+    }
+  },
+  {
+    "file": "3_jpg.rf.8iezKii3Stp4dJVh7p6c.jpg",
+    "split": "train",
+    "label": "Pakcoy-Diseased",
+    "tie": false,
+    "box_counts": {
+      "Pakcoy-Diseased": 2,
+      "Selada-Diseased": 1
+    }
+  }
+]

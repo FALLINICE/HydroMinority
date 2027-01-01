@@ -1,0 +1,5 @@
+model,n,seeds,omitted
+fasterrcnn,4,42;44;45;46,43
+retinanet,5,42;43;44;45;46,
+fcos,5,42;43;44;45;46,
+rtdetr,5,42;43;44;45;46,

@@ -1,0 +1,32 @@
+file,md5,n_copies,labels_per_copy
+train/21_jpg.rf.VisclgiB5O7iLaMA6Ta9.jpg,79c3d0a8b372ca95cd4128bfba0b947d,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/18_jpg.rf.BZV1hnX85qfmt3NRJ19F.jpg,926fcdc503535e2bb8173f473e072029,9,Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/8_jpg.rf.1KKjkUI7o1FrBfp50n57.jpg,1e0092c3a9ede5d2e653c5abda677254,6,Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/61 - Copy_jpg.rf.SmAxLzY0LsexMhfCTtkW.jpg,fd060d1537fcc491ba5d874ef007f488,7,Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased
+train/44_jpg.rf.9I32x8vecZmHncbsiQRl.jpg,ef5d8a68d3d6aa60f1e4c9bfa5e7a571,9,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Selada-Diseased
+train/22_jpg.rf.8PNA9sd4gTmCv9tZlQQg.jpg,9a5590c77a6f18fd8a321ecc4cca93de,8,Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased
+train/3 - Copy_jpg.rf.F3MZ3bncapQMmC6sFo1V.jpg,92e60d5f07ccad5927766b562eb549aa,6,Selada-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/30_jpg.rf.6epYzjkq74RLSG1S9ncN.jpg,5965e95a4762a127c1f0a77dd562c987,7,Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/11_jpg.rf.J3neefs5JFZaWl8rjYzp.jpg,591c4a13d3854c0d434fdc619602d1d9,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased
+train/1_jpg.rf.6yyktCYCYHEZGMOjFA8O.jpg,f76f8e33724a2fe26934a592d3ea176b,5,Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/13_jpg.rf.HHyFFG0s2IbQuebxTBMJ.jpg,af133e2b0f4922c21113d11000bbf9a0,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/10_jpg.rf.FZe5izp0Jhi7C0Gm3jcC.jpg,ff88e8a8e60385b5b5890b6e5568a022,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/124_jpg.rf.Psg4qc3a5G9tkJoPPCwt.jpg,4660717f367f256db7cfbf14ab60a2ea,8,Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/12_jpg.rf.DsIDVT6QLF6HDyJsPfxS.jpg,2bed554ef7d5fe899181904b03525f5c,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/110_jpg.rf.7oQ8javM14RNASiHd80G.jpg,4002a8488f4347b1c91087f79e592aa9,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased
+train/101_jpg.rf.0SVvWTo45Swsm7BOU4Iq.jpg,b4668fd74e427ff56e8bd66d65f4f659,7,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Pakcoy-Diseased
+train/lettuce_anthracnose14_jpg.rf.pEs2XovN3Uu4CKGYxfAf.jpg,2ed074ae5025865b2762294204a3da1c,10,Selada-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Selada-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased
+train/7_jpg.rf.7eaA2GN9hmjXWBXRJuug.jpg,27b5f536c25b9864856a1d57b1a3fbd5,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/103_jpg.rf.FgRbhD5GXCy1Q2UJSS7y.jpg,1e78126e19d69f525e9b1e5613311a71,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased
+train/100_jpg.rf.6Hzn4EhfuRmNTcStFfAX.jpg,f1d14a112b8ec7726e6d9e2a63861aea,7,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Selada-Diseased
+train/26_jpg.rf.5Vyjcws4js1YvCxfZqC5.jpg,6a9ec88422b7cf77a65ab852913e9557,10,Bayam-Diseased ; Bayam-Diseased ; Bayam-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Bayam-Diseased ; Bayam-Diseased
+train/14 - Copy_jpg.rf.H6JmUud8Im8YoxikvTGy.jpg,a9c346f19b2ba903301381c768099136,7,Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Pakcoy-Diseased
+train/49_jpg.rf.9EdulP3S2FruNJ8IRcoE.jpg,ac9791fa360cda4fe61e6146289b8221,6,Bayam-Diseased ; Bayam-Diseased ; Selada-Diseased ; Selada-Diseased ; Bayam-Diseased ; Bayam-Diseased
+train/14_jpg.rf.NZLem4RmFNhaSAGqqBFf.jpg,dc1e9dca0911137071f8a7d43123dcc3,5,Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/9_jpg.rf.B0ACqaMpHTVo9AYNAeoD.jpg,e727b33a41b3546d9b7afc09c3663c79,6,Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/12 - Copy_jpg.rf.JRrgxS6KqI6Mf1ZHPUkE.jpg,e5acdfe01357d8a3727059a2b0949bb4,8,Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/109_jpg.rf.9ViADIFTGydVss88t0hR.jpg,4835b84530cd77214a5cf3c3ff7d0c64,6,Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased
+train/17_jpg.rf.BZneKolCZCpGl5a7x0JQ.jpg,ffc05f8a71258fc88bc42c35fb93b21f,6,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased
+train/10 - Copy_jpg.rf.3rk8RLVbbbeUOhA75ykP.jpg,4b077bc669a8438b47c14fa1db9592d5,7,Selada-Diseased ; Selada-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Selada-Diseased
+train/120_jpg.rf.Bp9ZrVnlgTEOXlka7n7D.jpg,172ddb54d387b30f4b258b61c71d1733,8,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Selada-Diseased
+train/104_jpg.rf.4moTHQbCSHwV2qTAzM0S.jpg,c914ac49aa1ddc1ecb8257fddd224b10,8,Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Pakcoy-Diseased ; Selada-Diseased ; Pakcoy-Diseased
